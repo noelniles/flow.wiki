@@ -8,7 +8,7 @@ Flow is a tool to implement scientific work flows. This is just the beginning; m
 5. Support common scientific tasks like: linear algebra, analysis, computer vision, machine learning.
 
 # To do
-[] Find a workflow language.
-[] Support back propagation.
-[] Add computer vision library
-[] Testing!!!!!!!
+- [ ] Find a workflow language.  
+- [ ] Support back propagation.  
+- [ ] Add computer vision library.  
+- [ ] Testing!!!!!!!  
